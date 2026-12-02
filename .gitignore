@@ -1,0 +1,14 @@
+# Dados de terceiros: baixar das fontes originais (ver README)
+ToLD-Br-main/*
+!ToLD-Br-main/.gitkeep
+dados_externos/multilingual_hatecheck_pt/*
+!dados_externos/multilingual_hatecheck_pt/.gitkeep
+# Arquivos gerados pelo pipeline
+experimento/dados_preparados.csv
+experimento/contrafactuais.csv
+experimento/textos_extra.csv
+experimento/resultados/
+escrita/figuras/*
+!escrita/figuras/.gitkeep
+__pycache__/
+*.pyc

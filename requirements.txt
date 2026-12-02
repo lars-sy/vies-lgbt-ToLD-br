@@ -1,0 +1,13 @@
+# Versões usadas nas rodadas reportadas (Python 3.14.4, Ubuntu 26.04).
+# O PyTorch foi instalado na versão para ROCm 10.2.0 (GPU AMD); em GPU NVIDIA, instale a versão CUDA equivalente.
+torch==2.15.0
+transformers==5.24.1
+accelerate==1.16.0
+scikit-learn==1.9.1
+pandas==3.1.2
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+emoji==2.16.0
+lime==0.2.0.1
+shap==0.54.1
