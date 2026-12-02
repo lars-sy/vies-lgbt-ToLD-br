@@ -1,8 +1,8 @@
-# Viés contra termos de identidade LGBTQIAPN+ na detecção de homofobia em português
+# Viés contra termos de identidade LGBTQIAPN+ na detecção de LGBTQ+fobia em português
 
 Código do Projeto Individual da disciplina SIN5016 (Aprendizado de Máquina, PPgSI/EACH-USP, 2026) e do Artigo Individual que o acompanha (tutorial sobre LIME e SHAP).
 
-O trabalho compara três algoritmos na detecção binária de homofobia no ToLD-Br (regressão logística com TF-IDF, BERTimbau e BERTweet.BR) e mede o viés contra termos de identidade LGBTQIAPN+ por meio de taxas de erro por grupo, métricas de Borkan et al. (2019), um teste contrafactual e o Multilingual HateCheck em português.
+O trabalho compara três algoritmos na detecção binária de LGBTQ+fobia (categoria LGBTQ+fobia da base) no ToLD-Br (regressão logística com TF-IDF, BERTimbau e BERTweet.BR) e mede o viés contra termos de identidade LGBTQIAPN+ por meio de taxas de erro por grupo, métricas de Borkan et al. (2019), um teste contrafactual e o Multilingual HateCheck em português.
 
 ## Estrutura
 
@@ -40,7 +40,7 @@ Os modelos de linguagem levam cerca de 50 minutos cada na GPU acima (cinco parti
 
 ## Scripts
 
-### Projeto Individual: viés na detecção de homofobia
+### Projeto Individual: viés na detecção de LGBTQ+fobia
 
 Execução completa: `rodar_tudo.sh`.
 
