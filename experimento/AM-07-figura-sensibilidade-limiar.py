@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from comum import RESULTADOS, PASTA
 s = pd.read_csv(RESULTADOS / "tabela_sensibilidade_limiar.csv")
 modelos = [("regressao_logistica", "Regressão logística"), ("bertimbau", "BERTimbau"), ("bertweetbr", "BERTweet.BR")]
-series = [("recall", "Recall (classe homofobia)", "#257de0", "o", "-"),
+series = [("recall", "Recall (classe LGBTQ+fobia)", "#257de0", "o", "-"),
           ("FPR_A", "FPR grupo A (termos neutros)", "#f47230", "s", "--"),
           ("FPR_B", "FPR grupo B (ressignificados)", "#00b894", "^", ":")]
 plt.rcParams.update({"font.size": 8, "font.family": "serif", "font.serif": ["TeX Gyre Termes", "Liberation Serif"], "axes.spines.top": False, "axes.spines.right": False})

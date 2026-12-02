@@ -208,7 +208,7 @@ REMOCOES_METRICA = ["apagar"] if MODELO == "regressao_logistica" else ["apagar",
 
 
 def fidelidade(prob, texto, pesos, rng):
-    """Comprehensiveness e sufficiency no escore da classe homofobia, com a palavra removida apagando-a ou
+    """Comprehensiveness e sufficiency no escore da classe LGBTQ+fobia, com a palavra removida apagando-a ou
     trocando-a pelo token de máscara (remoção da MÉTRICA, independente da remoção da explicação; Covert et al., 2021, 10.2).
     Duas grades: k fixo = 1, 2, 3, 5 palavras (limitado a M) e proporções 5, 10, 20, 50% das palavras (ceil),
     como em DeYoung et al. (2020). Ordem = maior contribuição para a classe 1 primeiro.

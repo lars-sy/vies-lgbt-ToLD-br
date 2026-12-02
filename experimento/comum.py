@@ -16,7 +16,7 @@ def carregar():
 
 
 def melhor_limiar(y, escore):
-    """Limiar que maximiza o F1 da classe homofobia (Projeto, Seção 4, "Validação e seleção"). Devolve (limiar, f1)."""
+    """Limiar que maximiza o F1 da classe LGBTQ+fobia (Projeto, Seção 4, "Validação e seleção"). Devolve (limiar, f1)."""
     p, r, lim = precision_recall_curve(y, escore)
     f1 = np.where(p + r > 0, 2 * p * r / np.maximum(p + r, 1e-12), 0)[:-1]
     i = int(np.argmax(f1))
